@@ -8,7 +8,7 @@ public:
             for (int j = 0; j < n; j++) {
                 if (s[i] == t[j]) {
                     diff += abs(i - j);
-                    break;
+                   
                 }
             }
         }
