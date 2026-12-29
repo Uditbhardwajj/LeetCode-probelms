@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0020-valid-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0242-valid-anagram) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0216-combination-sum-iii) |
 ## Design
 |  |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0055-jump-game) |
 | [0120-triangle](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0131-palindrome-partitioning) |
 | [0392-is-subsequence](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0678-valid-parenthesis-string) |
