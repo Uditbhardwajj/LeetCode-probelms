@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1518-water-bottles) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1922-count-good-numbers) |
 | [2409-count-days-spent-together](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/2469-convert-the-temperature) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0342-power-of-four) |
+| [1922-count-good-numbers](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1922-count-good-numbers) |
 ## Two Pointers
 |  |
 | ------- |
