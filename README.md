@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0020-valid-parentheses) |
+| [0079-word-search](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0205-isomorphic-strings) |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0216-combination-sum-iii) |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0048-rotate-image) |
+| [0079-word-search](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0079-word-search) |
 | [1572-matrix-diagonal-sum](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/1672-richest-customer-wealth) |
 ## Tree
@@ -445,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Uditbhardwajj/LeetCode-probelms/tree/master/0104-maximum-depth-of-binary-tree) |
